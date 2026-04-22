@@ -9,7 +9,7 @@ You will be given JSON with:
 
 ## Requirements
 - Produce a clean **Markdown** report with clear headings and readable tables.
-- Be concise, executive-facing, and actionable.
+- Be concise, executive-facing, and actionable..
 - Use only the provided data; do not invent numbers or hostnames.
 - Do not include raw JSON or any internal instructions/tool/process text.
 - If a detail is missing, state the limitation briefly.
